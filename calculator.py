@@ -14,3 +14,9 @@ def divide (a , b ):
     return a / b
 
 # idk why this is here
+
+def modulo (a , b ):
+    """ Return the remainder of a divided by b."""
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
+    return a % b
