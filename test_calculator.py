@@ -12,3 +12,10 @@ def test_divide () :
         calculator . divide (1 , 0)
     except ValueError :
         assert False , " Expected ValueError "
+def test_modulo():
+    assert calculator.modulo(10, 3) == 1
+    try:
+        calculator.modulo(1, 0)
+        assert False, "Expected ValueError"
+    except ValueError:
+        pass
